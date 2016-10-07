@@ -4,5 +4,4 @@
 
 ## Sequence diagram (one input): ![Sequence diagram](http://i.imgur.com/QvIcMhV.png)
 
-
 ## Sequence diagram (one output): ![Sequence diagram](http://i.imgur.com/FQcObTU.png)
