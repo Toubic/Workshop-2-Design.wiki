@@ -4,7 +4,7 @@ I can get it up and running and it works.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
-The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values whatsoever. Which would have made the diagram easier to understand [1, s.250].  
+The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values on relations whatsoever. Which would have made the diagram easier to understand [1, s.250]. Also precising a bit more what is being sent in the interaction diagrams in some cases and there is no use of dashed arrows for return values at all. Which would have made it more clear what is being returned. "If you want to show that the receiver has finished processing the message and returns control to the sender, draw a dashed arrow from receiver to sender. Optionally, a value that the receiver returns to the sender can be placed near the return arrow."
 
 ## Is the Architecture ok?
 
@@ -30,22 +30,22 @@ No there is no business login in the UI which is good: ![UI](http://i.imgur.com/
 
 ## Is the requirement of a unique member id correctly done?
 
-Yes! Every member gets an unique member, auto incremented id. The only way to break this is if you manipulate the JSON file.
+Yes! Every member gets an unique id, auto incremented. The only way to break this is if you manipulate the JSON file.
 
 ## What is the quality of the implementation/source code?
 
-Naming could be improved otherwise I think it is good quality in the implementation. Like mentioned earlier naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. The "BoatClub" class which is strongly connected to the class "Member" could also be renamed to somthing like "MemberList" to really show the connection.
+Naming could be improved otherwise I think it is good quality in the implementation. Like mentioned earlier naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. The "BoatClub" class which is strongly connected to the class "Member" could also be renamed to something like "MemberList" to really show the connection.
 
 ## What is the quality of the design? Is it Object Oriented?
 
 The classes have high cohesion which is a part of good quality design in object orientation [1, p.324] and objects are connected using associations not ids.
 ## Is GRASP used correctly?
 
-Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [3, s.2]. Creator classes are used [3, s.4] and a controller class as well [3, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java", that functionality could have been provided from a library instead. Private members are accessed but there is not much control on what is set.
+Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [3, s.2]. Creator classes are used [3, s.4] and a controller class as well [3, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java", that functionality could have been provided from a library instead. Private members are accessed but there is not much control on what is set in the setters.
 
 ## As a developer would the diagrams help you and why/why not?
 
-The classes in the diagram are detailed but the diagram lacks a bit on explanations of relations like multiplicity values [1, s.250]. So declaring the classes will be easy but understanding the connections between classes might be harder.
+The classes in the diagram are detailed but the diagrams lacks a bit on explanations of relations. Like multiplicity values [1, s.250] in the class diagram and precising a bit more what is being sent in the interaction diagrams in some cases. Also there is no use of dashed arrows at all in the interaction diagrams which would have made it more clear what is being returned. So declaring the classes will be easy but understanding the connections between classes might be harder.
 
 ## What are the strong points of the design/implementation, what do you think is really good and why?
 
