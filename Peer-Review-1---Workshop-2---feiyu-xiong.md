@@ -4,7 +4,7 @@ The executable file won't work if there is no "members.txt" from the start. So y
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
-Missing the relation between "Boat" and "BoatCategory". According to "UML Class Diagrams: Reference" there should be one when using enums [2]: ![relationship](http://i.imgur.com/aHksxG1.jpg) Otherwise it looks good.
+Missing the relation between "Boat" and "BoatCategory". According to "UML Class Diagrams: Reference" there should be one when using enums [2]: ![relationship](http://i.imgur.com/aHksxG1.jpg) Otherwise it looks good with focus on relationships and classes for the entire application as stated in the assignment "A class diagram for the entire application, focus on relationships of the classes and important details (do not add every single attribute or operation)" [1].
 
 ## Is the Architecture ok?
 ## Is there a model view separation?
