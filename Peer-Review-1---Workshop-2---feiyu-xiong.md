@@ -37,6 +37,8 @@ Except for "Member"-ID being decided by "BoatId" and the application not being a
 Except for "Member.cs" having a dependency of "BoatId" when deciding an id for a member I think it is good object oriented quality with high cohesion within a class and good associations between classes. 
 
 ## Is GRASP used correctly?
+Good encapsulation with private members accessed via getters and setters. Good use of creators [4, s.4]
+
 Classes have high cohesion and are not too large or have too much responsibility.
 Classes have low coupling and are not too connected to other entities.
 Avoid the use of static variables or operations as well as global variables.
@@ -60,7 +62,8 @@ Primitive data types that should really be classes (painted types)
 
 2. UML Class Diagrams: Reference, 2016-10-11, https://msdn.microsoft.com/en-us/library/dd409437(v=vs.140).aspx
 
-
 3. MVC architecture, 2016-04-03, https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
+
+4. Rao D., GRASP Design Principles, 2012-12-09, https://www.cs.colorado.edu/~kena/classes/5448/f12/presentation-materials/rao.pdf
 
 4. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
