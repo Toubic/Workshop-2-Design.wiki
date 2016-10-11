@@ -33,11 +33,14 @@ No there is no business login in the UI which is good: ![UI](http://i.imgur.com/
 Yes! Every member gets an unique member, auto incremented id. The only way to break this is if you manipulate the JSON file.
 
 ## What is the quality of the implementation/source code?
+
 Naming could be improved otherwise I think it is good quality in the implementation. Like mentioned earlier naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. The "BoatClub" class which is strongly connected to the class "Member" could also be renamed to somthing like "MemberList" to really show the connection.
 
 ## What is the quality of the design? Is it Object Oriented?
+
 The classes have high cohesion which is a part of good quality design in object orientation [1, p.324] and objects are connected using associations not ids.
 ## Is GRASP used correctly?
+
 Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [3, s.2]. Creator classes are used [3, s.4] and a controller class as well [3, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java", that functionality could have been provided from a library instead. Private members are accessed but there is not much control on what is set.
 
 ## As a developer would the diagrams help you and why/why not?
@@ -46,9 +49,23 @@ The classes in the diagram are detailed but the diagram lacks a bit on explanati
 
 ## What are the strong points of the design/implementation, what do you think is really good and why?
 
+* Detailed classes.
+
+* Low coupling between classes.
+
+* High cohesion in classes.
+
 ## What are the weaknesses of the design/implementation, what do you think should be changed and why?
 
+* Confusing naming of classes like the controller class "User" and BoatClub".
+
+* Relations between classes not so detailed in the diagrams.
+
+* Static method called "isNumeric" in "User.java".
+
 ## Do you think the design/implementation has passed the grade 2 criteria?
+
+After fixing the weaknesses I think the solution has passed the grade 2 criteria
 
 ## References:
 
