@@ -24,6 +24,8 @@ Controller "HandleBoats" is coupled with models "Boat" and "Member". The control
 The model is suited to a console application since it doesn't override ToString()-functions to return formated strings for a "Member" and a "Boat".
 ## Are there domain rules in the UI?
 
+No they are separated using the MVC pattern [3].
+
 ## Is the requirement of a unique member id correctly done?
 
 ## What is the quality of the implementation/source code?
