@@ -14,7 +14,10 @@ The architecture is structured according to the MVC pattern. Which makes it very
 There is a model view separtion and in the class diagram it is very clear and in the interaction diagrams there is a separation as well. In the intercation diagram the model view separation is not as clear as in the class diagram. Even though you get it eventually. In the source code it is devided in different maps to show the model view separation.
 
 ## Is the model coupled to the user interface?
-Models "Boat" and "Member" are coupled to respective views "BoatView", "MemberView" and "MemberListView".  
+
+Models "Boat" and "Member" are coupled to respective views "BoatView", "MemberView" and "MemberListView".
+
+Controller "HandleBoats" is coupled with models "Boat" and "Member". The controller "HandleMembers" is coupled with "MemberList" and "Member".  
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
 ## Are there domain rules in the UI?
 
