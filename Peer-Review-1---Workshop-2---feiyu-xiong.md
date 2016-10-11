@@ -7,6 +7,9 @@ The executable file won't work if there is no "members.txt" from the start. So y
 Missing the relation between "Boat" and "BoatCategory". According to "UML Class Diagrams: Reference" there should be one when using enums [2]: ![relationship](http://i.imgur.com/aHksxG1.jpg) Otherwise it looks good with focus on relationships and classes for the entire application as stated in the assignment "A class diagram for the entire application, focus on relationships of the classes and important details (do not add every single attribute or operation)" [1].
 
 ## Is the Architecture ok?
+
+The architecture is structured according to the MVC pattern. Which makes it very well organized and understandable separating the business logic from the interface [3]
+
 ## Is there a model view separation?
 ## Is the model coupled to the user interface?
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
@@ -47,4 +50,7 @@ Primitive data types that should really be classes (painted types)
 
 2. UML Class Diagrams: Reference, 2016-10-11, https://msdn.microsoft.com/en-us/library/dd409437(v=vs.140).aspx
 
-3. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
+
+3. MVC architecture, 2016-04-03, https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
+
+4. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
