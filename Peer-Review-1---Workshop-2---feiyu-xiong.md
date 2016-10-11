@@ -1,4 +1,4 @@
-# [Peer Review 1   Workshop 2   feiyu xiong](https://github.com/fx222ab/main/tree/master/Workshop%202)
+# [Workshop 2   feiyu xiong](https://github.com/fx222ab/main/tree/master/Workshop%202)
 ## Try to compile/use the source code using the instructions provided. Can you get it up and running? Is anything problematic? Are there steps missing or assumptions made?
 
 The executable file won't work if there is no "members.txt" from the start. So you have to create one manually. Otherwise the application crashes and it should not do that. "The application should not crash but it does not need to be user friendly." [1].
