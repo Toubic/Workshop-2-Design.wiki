@@ -4,7 +4,9 @@ I can get it up and running and it works.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
-The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values on relations whatsoever. Which would have made the class diagram easier to understand [1, s.250]. In the interaction diagrams precising a bit more what is being sent in some cases would probably be helpful and there is no use of dashed arrows for return values at all. Which would have made it more clear what is being returned in the interaction diagrams. "If you want to show that the receiver has finished processing the message and returns control to the sender, draw a dashed arrow from receiver to sender. Optionally, a value that the receiver returns to the sender can be placed near the return arrow." [2]. I think there is a missing return value from "Member" to "BoatClub" in "newMemberSequence.pdf".
+The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values on relations whatsoever. Which would have made the class diagram easier to understand [1, s.250]. 
+
+In the interaction diagrams, precising a bit more what is being sent in some cases would probably be helpful and there is no use of dashed arrows for return values at all. Which would have made it more clear what is being returned in the interaction diagrams. "If you want to show that the receiver has finished processing the message and returns control to the sender, draw a dashed arrow from receiver to sender. Optionally, a value that the receiver returns to the sender can be placed near the return arrow." [2]. I think there is a missing return value from "Member" to "BoatClub" in "newMemberSequence.pdf".
 
 ## Is the Architecture ok?
 
@@ -41,7 +43,7 @@ Naming could be improved otherwise I think it is good quality in the implementat
 The classes have high cohesion which is a part of good quality design in object orientation [1, p.324] and objects are connected using associations not ids.
 ## Is GRASP used correctly?
 
-Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [4, s.2]. Creator classes are used [4, s.4] and a controller class as well [4, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java", that functionality could have been provided from a library instead. Private members are accessed via setters and getters but there are not much control on what is set in the setters.
+Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [4, s.2]. Creator classes are used [4, s.4] and a controller class as well [4, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java". That functionality could have been provided from a library instead. Private members are accessed via setters and getters but there are not much control on what is set in the setters.
 
 ## As a developer would the diagrams help you and why/why not?
 
@@ -61,9 +63,9 @@ So declaring the classes will be easy but understanding the connections between 
 
 ## What are the weaknesses of the design/implementation, what do you think should be changed and why?
 
-* Confusing naming of classes like the controller class "User" and BoatClub".
+* Confusing naming of classes like the controller class "User" and "BoatClub".
 
-* Details about relations.
+* Details about relations and no dashed return arrows.
 
 * Static method called "isNumeric" in "User.java".
 
