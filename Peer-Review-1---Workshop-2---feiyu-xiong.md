@@ -38,3 +38,7 @@ What are the strong points of the design/implementation, what do you think is re
 What are the weaknesses of the design/implementation, what do you think should be changed and why?
 
 Do you think the design/implementation has passed the grade 2 criteria?
+
+References:
+
+1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
