@@ -19,6 +19,8 @@ Models "Boat" and "Member" are coupled to respective views "BoatView", "MemberVi
 
 Controller "HandleBoats" is coupled with models "Boat" and "Member". The controller "HandleMembers" is coupled with "MemberList" and "Member".  
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
+
+The model is suited to a console application since it doesn't override ToString()-functions to return formated strings for a "Member" and a "Boat".
 ## Are there domain rules in the UI?
 
 ## Is the requirement of a unique member id correctly done?
