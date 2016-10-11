@@ -20,11 +20,19 @@ None of the models "Boat", "Member" and "BoatClub" are coupled to the user inter
 in new applications or attached to a new interface." [1, p.329].
 
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
+
+The model is designed with the console in mind and even have a class called "Console".
+
 ## Are there domain rules in the UI?
+
+No there is no business login in the UI which is good: ![UI](http://i.imgur.com/F2MBBtU.jpg)
+
+
 
 ## Is the requirement of a unique member id correctly done?
 
 ## What is the quality of the implementation/source code?
+changeboat in view
 Code Standards
 Naming
 Duplication
