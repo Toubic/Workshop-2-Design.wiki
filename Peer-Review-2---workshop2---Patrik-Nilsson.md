@@ -1,5 +1,6 @@
 # [workshop2 Patrik Nilsson](https://github.com/patni92/1dv607-uml/tree/master/workshop2)
 ## Try to compile/use the source code using the instructions provided. Can you get it up and running? Is anything problematic? Are there steps missing or assumptions made?
+I can get it up and running and it works.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
