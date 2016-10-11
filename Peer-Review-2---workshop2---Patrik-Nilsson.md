@@ -33,12 +33,7 @@ No there is no business login in the UI which is good: ![UI](http://i.imgur.com/
 Yes! Every member gets an unique member, auto incremented id. The only way to break this is if you manipulate the JSON file.
 
 ## What is the quality of the implementation/source code?
-changeboat in view
-Code Standards
-Naming
-Duplication
-Dead Code
-...
+Naming could be improved otherwise I think it is good quality in the implementation. Like mentioned earlier naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. The "BoatClub" class which is strongly connected to the class "Member" could also be renamed to somthing like "MemberList" to really show the connection.
 
 ## What is the quality of the design? Is it Object Oriented?
 Objects are connected using associations and not with keys/ids.
