@@ -31,23 +31,13 @@ Yes:
 ![Unique ID](http://i.imgur.com/UmcVyDF.jpg)
 
 ## What is the quality of the implementation/source code?
-Except for "Member"-ID being decided by "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality. 
+Except for "Member"-ID being decided by "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality.
 
 ## What is the quality of the design? Is it Object Oriented?
 Except for "Member.cs" having a dependency of "BoatId" when deciding an id for a member I think it is good object oriented quality with high cohesion within a class and good associations between classes. 
 
 ## Is GRASP used correctly?
-Good encapsulation with private members accessed via getters and setters. Good use of creators [4, s.4]
-
-Classes have high cohesion and are not too large or have too much responsibility.
-Classes have low coupling and are not too connected to other entities.
-Avoid the use of static variables or operations as well as global variables.
-Avoid hidden dependencies.
-Information should be encapsulated.
-Inspired from the Domain Model.
-Primitive data types that should really be classes (painted types)
-...
-
+Good encapsulation with private members accessed via getters and setters. Good use of creators [4, s.4] Cohesion is high in classes except for using "BoatId" to determine the "Member" id. The classes "HandleMembers" and "HandleBoats" have higher coupling than the rest of the classes. Might be a good idea to see if you really need all those relations [4, s.12].
 
 ## As a developer would the diagrams help you and why/why not?
 
