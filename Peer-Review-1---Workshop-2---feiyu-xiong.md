@@ -35,7 +35,8 @@ Yes:
 Except for "Member"-ID being decided by "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality. 
 
 ## What is the quality of the design? Is it Object Oriented?
-Objects are connected using associations and not with keys/ids.
+Except for "Member.cs" having a dependency of "BoatId" when deciding an id for a member I think it is good object oriented quality with high cohesion within a class and good associations between classes. 
+
 ## Is GRASP used correctly?
 Classes have high cohesion and are not too large or have too much responsibility.
 Classes have low coupling and are not too connected to other entities.
