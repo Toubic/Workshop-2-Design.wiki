@@ -63,6 +63,8 @@ The classes in the diagram are detailed but the diagram lacks a bit on explanati
 
 * Static method called "isNumeric" in "User.java".
 
+* No packages around views, models and controllers in the class diagram, which would have made the diagram more organized.
+
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
 After fixing the weaknesses I think the solution has passed the grade 2 criteria.
