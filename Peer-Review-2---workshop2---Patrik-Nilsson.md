@@ -11,7 +11,14 @@ The diagrams and implementation conform in general, there are some things left o
 The architecture is a bit confusing with the naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. Applying packages for wrapping views, controllers and models could also help to enhance the understanding of the MVC architecture in this solution: ![packages](http://www.atug.com/images/PureMvcRefactorImages/puremvcfussUMLstep5takestock.png) [2]  
 
 ## Is there a model view separation?
+
+There is a model view separation but as explained earlier it could be made more clearer.
+
 ## Is the model coupled to the user interface?
+
+None of the models "Boat", "Member" and "BoatClub" are coupled to the user interface which is good according to the Model-View Separation Principle. "Do not connect or couple non-UI objects directly to UI objects." and "Why? Because the windows are related to a particular application, while (ideally) the non-windowing objects may be reused
+in new applications or attached to a new interface." [1, p.329].
+
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
 ## Are there domain rules in the UI?
 
