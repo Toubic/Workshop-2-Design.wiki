@@ -30,6 +30,8 @@ No there is no business login in the UI which is good: ![UI](http://i.imgur.com/
 
 ## Is the requirement of a unique member id correctly done?
 
+Yes! Every member gets an unique member, auto incremented id. The only way to break this is if you manipulate the JSON file.
+
 ## What is the quality of the implementation/source code?
 changeboat in view
 Code Standards
