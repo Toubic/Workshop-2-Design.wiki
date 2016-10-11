@@ -36,19 +36,13 @@ Yes! Every member gets an unique member, auto incremented id. The only way to br
 Naming could be improved otherwise I think it is good quality in the implementation. Like mentioned earlier naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. The "BoatClub" class which is strongly connected to the class "Member" could also be renamed to somthing like "MemberList" to really show the connection.
 
 ## What is the quality of the design? Is it Object Oriented?
-Objects are connected using associations and not with keys/ids.
+The classes have high cohesion which is a part of good quality design in object orientation [1, p.324] and objects are connected using associations not ids.
 ## Is GRASP used correctly?
-Classes have high cohesion and are not too large or have too much responsibility.
-Classes have low coupling and are not too connected to other entities.
-Avoid the use of static variables or operations as well as global variables.
-Avoid hidden dependencies.
-Information should be encapsulated.
-Inspired from the Domain Model.
-Primitive data types that should really be classes (painted types)
-...
-
+Classes have high cohesion and low coupling that is part of the nine GRASP patterns according to Rao [3, s.2]. Creator classes are used [3, s.4] and a controller class as well [3, s.16]. No use of static variables but there is a use of a static method called "isNumeric" in "User.java", that functionality could have been provided from a library instead. Private members are accessed but there is not much control on what is set.
 
 ## As a developer would the diagrams help you and why/why not?
+
+The classes in the diagram are detailed but the diagram lacks a bit on explanations of relations like multiplicity values [1, s.250]. So declaring the classes will be easy but understanding the connections between classes might be harder.
 
 ## What are the strong points of the design/implementation, what do you think is really good and why?
 
@@ -61,3 +55,5 @@ Primitive data types that should really be classes (painted types)
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
 
 2. Bulka A., puremvcfussUMLstep5takestock.png, 2012-07-29, http://www.atug.com/images/PureMvcRefactorImages/puremvcfussUMLstep5takestock.png
+
+3. Rao D., GRASP Design Principles, 2012-12-09, https://www.cs.colorado.edu/~kena/classes/5448/f12/presentation-materials/rao.pdf
