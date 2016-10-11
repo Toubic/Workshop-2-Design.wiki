@@ -11,6 +11,8 @@ Missing the relation between "Boat" and "BoatCategory". According to "UML Class 
 The architecture is structured according to the MVC pattern. Which makes it very well organized and understandable separating the business logic from the interface [3]
 
 ## Is there a model view separation?
+There is a model view separtion and in the class diagram it is very clear and in the interaction diagrams there is a separation as well. In the intercation diagram the model view separation is not as clear as in the class diagram. Even though you get it eventually. In the source code it is devided in different maps to show the model view separation.
+
 ## Is the model coupled to the user interface?
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
 ## Are there domain rules in the UI?
