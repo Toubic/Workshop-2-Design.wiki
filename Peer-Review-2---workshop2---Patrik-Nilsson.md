@@ -4,6 +4,7 @@ I can get it up and running and it works.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
+The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values whatsoever. Which would have made the diagram easier to understand [1, s.250].  
 
 ## Is the Architecture ok?
 ## Is there a model view separation?
