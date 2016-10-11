@@ -41,6 +41,8 @@ Good encapsulation with private members accessed via getters and setters. Good u
 
 ## As a developer would the diagrams help you and why/why not?
 
+Since the focus for the diagrams was more on relations it will help me as a developer out more with that: "A class diagram for the entire application, focus on relationships of the classes and important details (do not add every single attribute or operation)" [1]. Some attributes, their types and also operations were left out because of that focus area so it won't help me much with that. 
+
 ## What are the strong points of the design/implementation, what do you think is really good and why?
 
 ## What are the weaknesses of the design/implementation, what do you think should be changed and why?
