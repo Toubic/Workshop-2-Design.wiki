@@ -28,6 +28,9 @@ No they are separated using the MVC architecture [3].
 
 ## Is the requirement of a unique member id correctly done?
 
+Yes:
+![Unique ID](http://i.imgur.com/UmcVyDF.jpg)
+
 ## What is the quality of the implementation/source code?
 Code Standards
 Naming
