@@ -26,8 +26,7 @@ The model is designed with the console in mind and even have a class called "Con
 ## Are there domain rules in the UI?
 
 No there is no business login in the UI which is good: ![UI](http://i.imgur.com/F2MBBtU.jpg)
-
-
+"Do not put application logic (such as a tax calculation) in the UI object methods." [1, p.329].
 
 ## Is the requirement of a unique member id correctly done?
 
