@@ -45,7 +45,13 @@ Since the focus for the diagrams was more on relations it will help me as a deve
 
 ## What are the strong points of the design/implementation, what do you think is really good and why?
 
+* The really strong focus on the MVC architecture will make the solution more organized and well structured.
+* Focus on relationships [1].
+
 ## What are the weaknesses of the design/implementation, what do you think should be changed and why?
+
+* Sometimes too many connections between classes that will make it harder to understand and also maintain the solution ("BoatId" and "HandleMembers").
+* No check if text file exist. ![No text file](http://i.imgur.com/5hR1BZr.jpg)
 
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
@@ -57,5 +63,3 @@ Since the focus for the diagrams was more on relations it will help me as a deve
 3. MVC architecture, 2016-04-03, https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
 
 4. Rao D., GRASP Design Principles, 2012-12-09, https://www.cs.colorado.edu/~kena/classes/5448/f12/presentation-materials/rao.pdf
-
-4. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
