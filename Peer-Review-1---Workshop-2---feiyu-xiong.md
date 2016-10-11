@@ -32,7 +32,7 @@ Yes:
 ![Unique ID](http://i.imgur.com/UmcVyDF.jpg)
 
 ## What is the quality of the implementation/source code?
-Except for "Member"-ID being decided by the ID of a "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality. 
+Except for "Member"-ID being decided by "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality. 
 
 ## What is the quality of the design? Is it Object Oriented?
 Objects are connected using associations and not with keys/ids.
