@@ -9,7 +9,7 @@ Missing the relation between "Boat" and "BoatCategory". According to "UML Class 
 
 ## Is the Architecture ok?
 
-The architecture is structured according to the MVC pattern. Which makes it very well organized and understandable separating the business logic from the interface [3]
+The architecture is structured according to the MVC architecture. Which makes it very well organized and understandable separating the business logic from the interface [3]
 
 ## Is there a model view separation?
 There is a model view separtion and in the class diagram it is very clear and in the interaction diagrams there is a separation as well. In the intercation diagram the model view separation is not as clear as in the class diagram. Even though you get it eventually. In the source code it is devided in different maps to show the model view separation.
@@ -21,6 +21,7 @@ No, only the views and the controllers are coupled to the user interface.
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
 
 The model is suited to a console application since it doesn't override ToString()-functions to return formated strings for a "Member" and a "Boat".
+
 ## Are there domain rules in the UI?
 
 No they are separated using the MVC architecture [3].
@@ -31,7 +32,7 @@ Yes:
 ![Unique ID](http://i.imgur.com/UmcVyDF.jpg)
 
 ## What is the quality of the implementation/source code?
-Except for "Member"-ID being decided by "BoatId" and the application not being able to handle when the text file doesn't exist I think the implementation has good quality.
+Except for "Member"-ID being decided by "BoatId" and the application crashing when the text file doesn't exist I think the implementation has good quality.
 
 ## What is the quality of the design? Is it Object Oriented?
 Except for "Member.cs" having a dependency of "BoatId" when deciding an id for a member I think it is good object oriented quality with high cohesion within a class and good associations between classes. 
