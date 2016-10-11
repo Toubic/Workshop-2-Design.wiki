@@ -7,6 +7,9 @@ I can get it up and running and it works.
 The diagrams and implementation conform in general, there are some things left out but the focus was supposed to be on relations so that is not a problem. Considering the UML notation there are no multiplicity values whatsoever. Which would have made the diagram easier to understand [1, s.250].  
 
 ## Is the Architecture ok?
+
+The architecture is a bit confusing with the naming a controller class "User" it could easily be mistaken for being a model class. Renaming it to include something like controller within the name and also include what it controls would be helpful. Applying packages for wrapping views, controllers and models could also help to enhance the understanding of the MVC architecture in this solution: ![packages](http://www.atug.com/images/PureMvcRefactorImages/puremvcfussUMLstep5takestock.png) [2]  
+
 ## Is there a model view separation?
 ## Is the model coupled to the user interface?
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
@@ -45,3 +48,5 @@ Primitive data types that should really be classes (painted types)
 ## References:
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
+
+2. Bulka A., puremvcfussUMLstep5takestock.png, 2012-07-29, http://www.atug.com/images/PureMvcRefactorImages/puremvcfussUMLstep5takestock.png
