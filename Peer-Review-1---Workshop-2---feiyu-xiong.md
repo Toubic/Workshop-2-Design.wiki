@@ -16,9 +16,8 @@ There is a model view separtion and in the class diagram it is very clear and in
 
 ## Is the model coupled to the user interface?
 
-Models "Boat" and "Member" are coupled to respective views "BoatView", "MemberView" and "MemberListView".
+No, only the views and the controllers are coupled to the user interface.
 
-Controller "HandleBoats" is coupled with models "Boat" and "Member". The controller "HandleMembers" is coupled with "MemberList" and "Member".  
 ## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
 
 The model is suited to a console application since it doesn't override ToString()-functions to return formated strings for a "Member" and a "Boat".
