@@ -1,19 +1,44 @@
-Try to compile/use the source code using the instructions provided. Can you get it up and running? Is anything problematic? Are there steps missing or assumptions made?
+## Try to compile/use the source code using the instructions provided. Can you get it up and running? Is anything problematic? Are there steps missing or assumptions made?
 
-Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
+## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction? Wrong relations? Correct UML notation?
 
-Is the Architecture ok? Is there a model view separation? Is the model coupled to the user interface? Is the model specialized for a certain kind of IU (for example returning formated strings to be printed) Are there domain rules in the UI?
 
-Is the requirement of a unique member id correctly done?
+## Is the Architecture ok?
+## Is there a model view separation?
+## Is the model coupled to the user interface?
+## Is the model specialized for a certain kind of IU (for example returning formated strings to be printed)
+## Are there domain rules in the UI?
 
-What is the quality of the implementation/source code? Code Standards Naming Duplication Dead Code ...
+## Is the requirement of a unique member id correctly done?
 
-What is the quality of the design? Is it Object Oriented? Objects are connected using associations and not with keys/ids. Is GRASP used correctly? Classes have high cohesion and are not too large or have too much responsibility. Classes have low coupling and are not too connected to other entities. Avoid the use of static variables or operations as well as global variables. Avoid hidden dependencies. Information should be encapsulated. Inspired from the Domain Model. Primitive data types that should really be classes (painted types) ...
+## What is the quality of the implementation/source code?
+Code Standards
+Naming
+Duplication
+Dead Code
+...
 
-As a developer would the diagrams help you and why/why not?
+## What is the quality of the design? Is it Object Oriented?
+Objects are connected using associations and not with keys/ids.
+## Is GRASP used correctly?
+Classes have high cohesion and are not too large or have too much responsibility.
+Classes have low coupling and are not too connected to other entities.
+Avoid the use of static variables or operations as well as global variables.
+Avoid hidden dependencies.
+Information should be encapsulated.
+Inspired from the Domain Model.
+Primitive data types that should really be classes (painted types)
+...
 
-What are the strong points of the design/implementation, what do you think is really good and why?
 
-What are the weaknesses of the design/implementation, what do you think should be changed and why?
+## As a developer would the diagrams help you and why/why not?
 
-Do you think the design/implementation has passed the grade 2 criteria?
+## What are the strong points of the design/implementation, what do you think is really good and why?
+
+## What are the weaknesses of the design/implementation, what do you think should be changed and why?
+
+## Do you think the design/implementation has passed the grade 2 criteria?
+
+## References:
+
+1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
