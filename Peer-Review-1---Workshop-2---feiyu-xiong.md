@@ -55,6 +55,8 @@ Since the focus for the diagrams was more on relations it will help me as a deve
 
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
+If the relationship between "Boat" and "BoatCategory" is added to the class diagram and also a fix is made so the application does not crash when there is no text file from the start. Then I think the design/implementation will pass the grade 2 criteria. "A class diagram for the entire application, focus on relationships of the classes and important details (do not add every single attribute or operation)" [1]. "The application should not crash but it does not need to be user friendly." [1].
+
 ## References:
 1. Ohlsson T., Workshop 2 – Design, 2014-09-21, https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-2-design/
 
