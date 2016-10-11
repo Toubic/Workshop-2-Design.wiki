@@ -65,7 +65,7 @@ The classes in the diagram are detailed but the diagram lacks a bit on explanati
 
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
-After fixing the weaknesses I think the solution has passed the grade 2 criteria
+After fixing the weaknesses I think the solution has passed the grade 2 criteria.
 
 ## References:
 
