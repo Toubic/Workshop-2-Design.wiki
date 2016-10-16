@@ -8,6 +8,6 @@
 
 ## References:
 
-1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-09-13, https://github.com/Toubic/Workshop-1-Domain-Modeling/wiki/Review-comments-WS1-(UML)---Christer-Hamberg
+1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
 
 2. Karlsson B., prtj Beppe Karlsson, 2016-10-10, https://github.com/beppek/1DV607/wiki/prtj
