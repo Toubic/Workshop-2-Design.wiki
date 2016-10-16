@@ -1,10 +1,10 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
-* Removed "becomes" association name because generalization already explains that relationship.
-
-"Some associations like 'become' does not add any value would be better to leave them out as per Larman chapter 9.14 Associations, - Description of Events could be improved as peer Larman chapter 9.13 When to Model with 'Description' Classes? [1]" [1].
-
 ## Changes - Feedback 2 - Beppe Karlsson:
+
+* Edited the program so it won't crash when you give it the wrong member id or boat index.
+
+"The program works as it should, however it does crash when you give it the wrong input. For example if you try to add a boat to a member id that is not registered. No error messages are shown, the program just exits. Which is fine since the reqs stated we do not need to show error messages. But the program should not crash." [2]
 
 ## References:
 
