@@ -10,4 +10,4 @@
 
 1. Hamberg C., Review comments WS1 (UML) Christer Hamberg, 2016-09-13, https://github.com/Toubic/Workshop-1-Domain-Modeling/wiki/Review-comments-WS1-(UML)---Christer-Hamberg
 
-2. Cebers M., Review of Tobias Johansson’s (tj22fe) Workshop 1, 2016-09-15, https://github.com/Toubic/Workshop-1-Domain-Modeling/wiki/Review-of-Tobias-Johansson%E2%80%99s-(tj22fe)-Workshop-1
+2. Karlsson B., prtj Beppe Karlsson, 2016-09-15, https://github.com/Toubic/Workshop-1-Domain-Modeling/wiki/Review-of-Tobias-Johansson%E2%80%99s-(tj22fe)-Workshop-1
