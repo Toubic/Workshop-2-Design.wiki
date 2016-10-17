@@ -26,7 +26,7 @@
 
 "The code quality is overall good. However there are a few cases of repeating code (Console.WriteLine("Enter member Id:")) which could be broken out into its own function and just be called repeatedly. That would also take care of typos that easily creep up on you when you retype the same stuff over and over." [2]
 
-* Renaming variables "theMember" to "member" to be more simplified and understandable.
+* Renaming variables "theMember" to "member" and "theType" to "boatType" to be more simplified and understandable.
 
 "There are also a few cases of theMember for example which could just be named member for a cleaner code. [3, Chapter 2: Meaningful Names]" [2]
 
