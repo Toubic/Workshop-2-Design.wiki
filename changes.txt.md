@@ -8,7 +8,7 @@
 
 * Removed multiplicity values at the source end because they are not needed in the class diagram.
 
-"The relation between classes does not need to be annotated in the same way as when making a Domain Model class diagram. Meaning you do not need to use multiplicity in the same way. For example multiplicity at the source end is not necessary. [1, Chapter 16.4 Ways to Show UML Attributes: Attribute Text and]"
+"The relation between classes does not need to be annotated in the same way as when making a Domain Model class diagram. Meaning you do not need to use multiplicity in the same way. For example multiplicity at the source end is not necessary. [1, Chapter 16.4 Ways to Show UML Attributes: Attribute Text and]" [2]
 
 ## References:
 
