@@ -2,7 +2,7 @@
 
 ## Changes - Feedback 2 - Beppe Karlsson:
 
-* Edited the program so it won't crash when you give it the wrong member id or boat index.
+* Edited the program so it won't crash when given the wrong option value, member id or boat index.
 
 "The program works as it should, however it does crash when you give it the wrong input. For example if you try to add a boat to a member id that is not registered. No error messages are shown, the program just exits. Which is fine since the reqs stated we do not need to show error messages. But the program should not crash." [2]
 
