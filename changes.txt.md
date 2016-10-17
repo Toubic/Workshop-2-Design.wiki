@@ -14,6 +14,10 @@
 
 "The sequence diagrams are a little confusing. Instead of drawing three arrows to create a member and show that we are passing information it can be put as one arrow with a call. [1, Chapter 15.1 Sequence and Communication Diagrams, Figure 15.3 showing the creation of a new entity in a sequence diagram]" [2]
 
+* Enhanced Model-View separation by moving initalization and saving functionality of the member database from "Program.cs" to "MemberDatabase.cs".
+
+"The Program class seems to be implemented as the view and the very first thing that happens in the Program class is database operations which would do better in a dedicated Database model. [2, L04 Model View Controller]" [2] 
+
 ## References:
 
 1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
