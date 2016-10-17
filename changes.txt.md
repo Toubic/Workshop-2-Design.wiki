@@ -22,6 +22,8 @@
 
 "The MemberDatabase performs View functionality when printing each member to the view. To maintain a Model/View separation the MemberDatabase class should return a list of members to display. The printing should be done in the view, not in the model." [2]
 
+* + intputMemberID function to decrease repetitive code.
+
 ## References:
 
 1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
