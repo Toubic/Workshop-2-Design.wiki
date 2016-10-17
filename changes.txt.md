@@ -26,6 +26,10 @@
 
 "The code quality is overall good. However there are a few cases of repeating code (Console.WriteLine("Enter member Id:")) which could be broken out into its own function and just be called repeatedly. That would also take care of typos that easily creep up on you when you retype the same stuff over and over." [2]
 
+* Renaming variables "theMember" to "member" to be more simplified.
+
+"There are also a few cases of theMember for example which could just be named member for a cleaner code. [3, Chapter 2: Meaningful Names]" [2]
+
 ## References:
 
 1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
