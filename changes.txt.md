@@ -10,6 +10,10 @@
 
 "The relation between classes does not need to be annotated in the same way as when making a Domain Model class diagram. Meaning you do not need to use multiplicity in the same way. For example multiplicity at the source end is not necessary. [1, Chapter 16.4 Ways to Show UML Attributes: Attribute Text and]" [2]
 
+* Removed extra arrows describing actions in sequence diagrams because they are more confusing than helping.
+
+"The sequence diagrams are a little confusing. Instead of drawing three arrows to create a member and show that we are passing information it can be put as one arrow with a call. [1, Chapter 15.1 Sequence and Communication Diagrams, Figure 15.3 showing the creation of a new entity in a sequence diagram]" [2]
+
 ## References:
 
 1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
