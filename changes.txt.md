@@ -8,7 +8,7 @@
 
 "Console class, which we assume program.cs in your case" [1]
 
-* Replaced arrow between "Program" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. Realization arrow changed to dependency arrow.
+* Replaced arrow between "ConsoleProgram" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. Realization arrow changed to dependency arrow.
 
 "Arrow from console to MemberDatabase presents wrong information. It should be replaced to direct dependency." [1] 
 
