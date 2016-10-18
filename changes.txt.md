@@ -1,5 +1,7 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
+Renamed "Console" to "Program" in the diagrams to make represent the source code better.
+
 * Added folders for "View" and "Model" in the project source code to make it more organized.
 
 "It would be easier for reviewers if you had your model classes and view class in separate folders." [1]
