@@ -58,7 +58,7 @@
 
 * Separated "Program.cs" to two files "Program.cs" and "ConsoleProgram.cs" to separate intialization of startup objects from the view.
 
-"The main method will just be responsible for creating objects that we need" [3]
+"The main method will just be responsible for creating objects that we need" [4]
 
 ## References:
 
@@ -66,4 +66,4 @@
 
 2. Karlsson B., prtj Beppe Karlsson, 2016-10-10, https://github.com/beppek/1DV607/wiki/prtj
 
-3. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
+4. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
