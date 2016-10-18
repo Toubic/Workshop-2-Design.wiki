@@ -66,4 +66,6 @@
 
 2. Karlsson B., prtj Beppe Karlsson, 2016-10-10, https://github.com/beppek/1DV607/wiki/prtj
 
+3. Olsson T., Workshop 2 – Design, 2014-09-21, https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-2-design/
+
 4. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
