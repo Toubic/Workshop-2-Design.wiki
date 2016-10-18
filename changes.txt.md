@@ -58,4 +58,4 @@
 
 2. Karlsson B., prtj Beppe Karlsson, 2016-10-10, https://github.com/beppek/1DV607/wiki/prtj
 
-3. 2. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
+3. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
