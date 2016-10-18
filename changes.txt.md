@@ -1,5 +1,7 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
+* Replaced arrow between "Program" (Former called Console) and "MemberDatabase" in class diagram because I used the wrong arrow. 
+
 ## Changes - Feedback 2 - Beppe Karlsson:
 
 * Edited the program so it won't crash when given the wrong option value, member id or boat index.
