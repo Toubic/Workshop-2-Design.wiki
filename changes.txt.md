@@ -1,10 +1,12 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
-* Renamed "Console" to "Program" in the diagrams to make them represent the source code better.
-
 * Added folders for "View" and "Model" in the project source code to make it more organized.
 
 "It would be easier for reviewers if you had your model classes and view class in separate folders." [1]
+
+* Renamed "Console" to "Program" in the diagrams to make them represent the source code better.
+
+"Console class, which we assume program.cs in your case" [1]
 
 * Replaced arrow between "Program" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. Realization arrow changed to dependency arrow.
 
