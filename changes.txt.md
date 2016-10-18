@@ -4,7 +4,7 @@
 
 "It would be easier for reviewers if you had your model classes and view class in separate folders." [1]
 
-* Renamed "Console" to "Program" in the diagrams to make them represent the source code better.
+* Renamed "Console" to "ConsoleProgram" in the diagrams to make them represent the source code better.
 
 "Console class, which we assume program.cs in your case" [1]
 
@@ -46,8 +46,16 @@
 
 "Encapsulation could have been used more generously. When I first looked at the class diagram I thought the visibility modifiers were wrong since most of them were set to public for things I felt should have been private to maintain good OOP practice. For example name and social security number on member. For example on the member class there are currently 4 public fields. They should all be made private with get and set properties (if needed). As they are set now they can easily be changed outside the class without any form of check that it is done correctly." [2]
 
+## General
+
+* Separated "Program.cs" to two files "Program.cs" and "ConsoleProgram.cs" to separate intialization of startup objects from the view.
+
+"The main method will just be responsible for creating objects that we need" [3]
+
 ## References:
 
 1. Buttar S. S. & Lee S., Peer review comments Tobias Johansson Songho Lee and Sarpreet Singh Buttar, 2016-10-10, https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2/Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf
 
 2. Karlsson B., prtj Beppe Karlsson, 2016-10-10, https://github.com/beppek/1DV607/wiki/prtj
+
+3. 2. Olsson T., OOA/D Lecture 3, Part 2, 2016-09-13, https://www.youtube.com/watch?time_continue=591&v=ymvjb7wb3so
