@@ -54,6 +54,8 @@
 
 "The Class Diagram show the relationship between the classes correctly. However the classes themselves may be a bit too detailed. Though personally I agree that it seems more useful to have more details as that would facilitate programming." [2]
 
+"A class diagram for the entire application, focus on relationships of the classes and important details (do not add every single attribute or operation)" [3]
+
 ## General
 
 * Separated "Program.cs" to two files "Program.cs" and "ConsoleProgram.cs" to separate intialization of startup objects from the view.
