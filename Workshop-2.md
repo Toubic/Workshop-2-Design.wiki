@@ -2,8 +2,8 @@
 
 ## [Download executable file](https://ufile.io/9002)
 
-## Class diagram: ![Class diagram](http://i.imgur.com/hNwgivx.png)
+## Class diagram: ![Class diagram](http://i.imgur.com/SC94v8M.png)
 
-## Sequence diagram (one input): ![Sequence diagram](http://i.imgur.com/QvIcMhV.png)
+## Sequence diagram (one input): ![Sequence diagram](http://i.imgur.com/3j398Io.png)
 
-## Sequence diagram (one output): ![Sequence diagram](http://i.imgur.com/FQcObTU.png)
+## Sequence diagram (one output): ![Sequence diagram](http://i.imgur.com/k1pllmE.png)
