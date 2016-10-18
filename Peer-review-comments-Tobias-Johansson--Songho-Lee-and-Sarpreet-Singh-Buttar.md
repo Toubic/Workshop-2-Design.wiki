@@ -1,1 +1,1 @@
-# [Peer review comments Tobias Johansson](https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2_Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf)
+# [Peer review comments Tobias Johansson](https://github.com/songhokun/1DV607-HT16/blob/master/Workshop2/Grade2/peer%20reviews%20from%20us/Tobias%20Johansson.pdf)
