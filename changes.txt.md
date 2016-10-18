@@ -1,6 +1,8 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
-* Replaced arrow between "Program" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. 
+* Replaced arrow between "Program" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. Realization arrow changed to dependency arrow.
+
+"Arrow from console to MemberDatabase presents wrong information. It should be replaced to direct dependency." [1] 
 
 ## Changes - Feedback 2 - Beppe Karlsson:
 
