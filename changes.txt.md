@@ -50,6 +50,10 @@
 
 "Encapsulation could have been used more generously. When I first looked at the class diagram I thought the visibility modifiers were wrong since most of them were set to public for things I felt should have been private to maintain good OOP practice. For example name and social security number on member. For example on the member class there are currently 4 public fields. They should all be made private with get and set properties (if needed). As they are set now they can easily be changed outside the class without any form of check that it is done correctly." [2]
 
+* Simplified the class diagram because it was too detailed.
+
+"The Class Diagram show the relationship between the classes correctly. However the classes themselves may be a bit too detailed. Though personally I agree that it seems more useful to have more details as that would facilitate programming." [2]
+
 ## General
 
 * Separated "Program.cs" to two files "Program.cs" and "ConsoleProgram.cs" to separate intialization of startup objects from the view.
