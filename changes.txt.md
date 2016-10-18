@@ -12,6 +12,10 @@
 
 "Arrow from console to MemberDatabase presents wrong information. It should be replaced to direct dependency." [1] 
 
+* Added forgotten dependencies involving "ConsoleProgram", "Member" and "BoatType" in the class diagram.
+
+"Console class, which we assume program.cs in your case, has direct dependencies on Member" [1]
+
 ## Changes - Feedback 2 - Beppe Karlsson:
 
 * Edited the program so it won't crash when given the wrong option value, member id or boat index.
