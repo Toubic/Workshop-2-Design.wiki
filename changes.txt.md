@@ -1,5 +1,9 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
+* Added maps for "View" and "Model" in the project source code to make it more organized.
+
+"It would be easier for reviewers if you had your model classes and view class in separate folders." [1]
+
 * Replaced arrow between "Program" (former called "Console") and "MemberDatabase" in class diagram because I used the wrong arrow. Realization arrow changed to dependency arrow.
 
 "Arrow from console to MemberDatabase presents wrong information. It should be replaced to direct dependency." [1] 
