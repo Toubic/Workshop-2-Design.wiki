@@ -1,6 +1,6 @@
 ## Changes - Feedback 1 - Songho Lee and Sarpreet Singh Buttar:
 
-* Added maps for "View" and "Model" in the project source code to make it more organized.
+* Added folders for "View" and "Model" in the project source code to make it more organized.
 
 "It would be easier for reviewers if you had your model classes and view class in separate folders." [1]
 
